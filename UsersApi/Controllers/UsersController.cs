@@ -41,7 +41,7 @@ public class UsersController : ControllerBase
     public async Task<IActionResult> Create([FromBody] CreateUserDto dto)
     {
         if (string.IsNullOrWhiteSpace(dto.FirstName) || string.IsNullOrWhiteSpace(dto.SecondName))
-            return BadRequest("FirstName и SecondName обязательны.");
+            return BadRequest("FirstName and SecondName are mandatory to be filled!");
 
         var user = new User
         {
